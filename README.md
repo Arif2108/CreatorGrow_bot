@@ -6,7 +6,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, ContextTyp
 
 # API keys will be added through GitHub Secrets
 TELEGRAM_TOKEN = os.environ["8688241097:AAEy0QzrViZ83z_8CufEEc9yYrW42DbgRj0"]
-GEMINI_API_KEY = os.environ["AQ.Ab8RN6Ks7sxob-wUfLKnjQpFX-YJxVMPEBNW_rCr6DiRWUxt_Q"]
+GEMINI_API_KEY = os.environ["ANW_rC
 
 genai.configure(api_key=GEMINI_API_KEY)
 model = genai.GenerativeModel("gemini-2.0-flash")
